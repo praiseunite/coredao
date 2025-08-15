@@ -1,6 +1,6 @@
 {
   "contractName": "EnhancedPropellantBadgeNFT",
-  "address": "0x60897c9f112Aaf304902F1371dfB70D3F0F00A94",
+  "address": "0x165D43D323D2a4066CDC73692C5199Fb39421c10",
   "network": "testnet",
   "chainId": 1114,
   "abi": [
@@ -1417,5 +1417,5 @@
       "type": "function"
     }
   ],
-  "deployedAt": "2025-08-14T23:41:55.886Z"
+  "deployedAt": "2025-08-15T13:53:21.520Z"
 }
