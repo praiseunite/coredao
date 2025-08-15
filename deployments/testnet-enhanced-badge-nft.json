@@ -1,0 +1,15 @@
+{
+  "contractName": "EnhancedPropellantBadgeNFT",
+  "address": "0x18716D67eb414B70D8A7d25245f4bc1Fc3250DcE",
+  "network": "testnet",
+  "deployedAt": "2025-08-14T17:14:29.966Z",
+  "deploymentBlock": 7329568,
+  "roles": {
+    "NONE": 0,
+    "USER": 1,
+    "TALENT": 2,
+    "ORGANIZATION": 3,
+    "ADMIN": 4,
+    "SUPER_ADMIN": 5
+  }
+}
